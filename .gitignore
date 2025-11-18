@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Exclude subdirectories
+hyperliquid-python-sdk/
